@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-02",
+  "scanned": 306,
+  "qualifying": 20,
+  "dropped_no_odds": [
+    "Levski Sofia II vs Belasitsa (BULGARIA: Third League - South-West)",
+    "TSV Havelse U19 vs Paderborn U19 (GERMANY: DFB Youth League - Preliminary)",
+    "PSGC Ciamis vs Garudayaksa (INDONESIA: I.League Cup)",
+    "KF Ulpiana vs Prishtina e Re (KOSOVO: Kosovar Cup)"
+  ],
+  "fetch_errors": []
+}
